@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Connect with Findon Software | November Fair</title>
+  <meta name="description"
+    content="Met us at the November fair? Tell us what awkward process or software problem you'd like to make easier, and we'll reply asynchronously with practical delivery ideas." />
+  <link rel="canonical" href="https://findonsoftware.com/fair" />
+  <link rel="icon" type="image/x-icon" href="../img/icon.png" />
+
+  <style>
+    :root {
+      --brand-navy: #052345;
+      --brand-blue: #336699;
+      --brand-blue-hover: #29527a;
+      --brand-sky: #38b6ff;
+      --bg-page: #f4f7fb;
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border-color: #cbd5e1;
+      --border-focus: #336699;
+      --success-green: #059669;
+      --radius: 12px;
+      --shadow: 0 10px 25px -5px rgba(5, 35, 69, 0.08), 0 8px 10px -6px rgba(5, 35, 69, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Navigation Bar */
+    .top-bar {
+      background: linear-gradient(135deg, #052345 0%, #0d3b66 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 4px 16px rgba(5, 35, 69, 0.12);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .top-bar-inner {
+      max-width: 580px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+      transition: opacity 0.2s ease;
+    }
+
+    .brand-link:hover {
+      opacity: 0.92;
+    }
+
+    .brand-icon {
+      height: 42px;
+      width: 42px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+
+    .fair-pill {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      white-space: nowrap;
+    }
+
+    /* Main Container */
+    .main-wrap {
+      flex: 1 0 auto;
+      padding: 24px 16px 40px 16px;
+      margin-top: 0;
+    }
+
+    .form-card {
+      background: var(--card-bg);
+      max-width: 580px;
+      margin: 0 auto;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+      border: 1px solid rgba(203, 213, 225, 0.6);
+    }
+
+    @media (min-width: 640px) {
+      .top-bar {
+        padding: 16px 24px;
+      }
+
+      .brand-icon {
+        height: 46px;
+        width: 46px;
+      }
+
+      .brand-name {
+        font-size: 1.35rem;
+      }
+
+      .main-wrap {
+        padding: 36px 24px 48px 24px;
+      }
+
+      .form-card {
+        padding: 36px 36px;
+      }
+    }
+
+    /* Header Context */
+    .stand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: rgba(51, 102, 153, 0.1);
+      color: var(--brand-blue);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      margin-bottom: 14px;
+    }
+
+    .stand-badge::before {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      background-color: var(--brand-blue);
+      border-radius: 50%;
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--brand-navy);
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    @media (min-width: 640px) {
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+
+    .lead-text {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.55;
+      margin-bottom: 24px;
+    }
+
+    /* Form Styles */
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .required {
+      color: #e11d48;
+    }
+
+    .optional {
+      color: var(--text-muted);
+      font-weight: 400;
+      font-size: 0.825rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      max-width: 100%;
+      font-family: inherit;
+      font-size: 1rem;
+      /* >= 16px to prevent iOS auto-zoom */
+      color: var(--text-main);
+      background-color: #ffffff;
+      border: 1.5px solid var(--border-color);
+      border-radius: 8px;
+      padding: 12px 14px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--border-focus);
+      box-shadow: 0 0 0 3px rgba(51, 102, 153, 0.15);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .field-hint {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 5px;
+    }
+
+    /* Submit Button */
+    .submit-btn {
+      width: 100%;
+      min-height: 50px;
+      background-color: var(--brand-blue);
+      color: #ffffff;
+      font-size: 1.05rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      padding: 14px 24px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+      touch-action: manipulation;
+    }
+
+    .submit-btn:hover {
+      background-color: var(--brand-blue-hover);
+    }
+
+    .submit-btn:active {
+      transform: scale(0.99);
+    }
+
+    .submit-btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Spinner */
+    .spinner {
+      display: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-top-color: #ffffff;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .is-submitting .spinner {
+      display: inline-block;
+    }
+
+    .is-submitting .btn-arrow {
+      display: none;
+    }
+
+    /* Reassurance & Direct Fallback */
+    .assurance-text {
+      text-align: center;
+      font-size: 0.825rem;
+      color: var(--text-muted);
+      margin-top: 16px;
+      line-height: 1.45;
+    }
+
+    .assurance-text strong {
+      color: var(--text-main);
+    }
+
+    .direct-contact {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .direct-contact a {
+      color: var(--brand-blue);
+      text-decoration: underline;
+      font-weight: 500;
+    }
+
+    /* Confirmation State */
+    .confirmation-view {
+      display: none;
+      text-align: center;
+      padding: 12px 4px;
+    }
+
+    .confirmation-icon {
+      width: 64px;
+      height: 64px;
+      background-color: #d1fae5;
+      color: var(--success-green);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .confirmation-view h2 {
+      font-size: 1.5rem;
+      color: var(--brand-navy);
+      margin-bottom: 12px;
+    }
+
+    .confirmation-view p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.55;
+      margin-bottom: 16px;
+    }
+
+    .confirmation-actions {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .action-link {
+      display: inline-block;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .action-link-primary {
+      background-color: var(--brand-blue);
+      color: #ffffff;
+    }
+
+    .action-link-primary:hover {
+      background-color: var(--brand-blue-hover);
+    }
+
+    .action-link-secondary {
+      background-color: #f1f5f9;
+      color: var(--text-main);
+    }
+
+    .action-link-secondary:hover {
+      background-color: #e2e8f0;
+    }
+
+    /* Error alert */
+    .error-banner {
+      display: none;
+      background-color: #fff1f2;
+      border: 1px solid #fecdd3;
+      color: #9f1239;
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+      line-height: 1.45;
+    }
+
+    .error-banner a {
+      color: #9f1239;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      flex-shrink: 0;
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      background-color: #eaeff5;
+      border-top: 1px solid #dbe2ec;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+
+    footer a:hover {
+      color: var(--brand-navy);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a href="../index.html" class="brand-link" title="Findon Software Home">
+        <img src="../img/LogoTranstParentWhite.png" alt="Findon Software" class="brand-icon" />
+        <span class="brand-name">Findon Software</span>
+      </a>
+      <span class="fair-pill">November Fair</span>
+    </div>
+  </header>
+
+  <!-- Main Content Card -->
+  <main class="main-wrap">
+    <div class="form-card">
+
+      <!-- Form View -->
+      <div id="formView">
+        <div class="stand-badge">November Fair · Stand Follow-Up</div>
+        <h1>What awkward process would you like to make easier?</h1>
+        <p class="lead-text">
+          Met us at the stand? Whether it's an unwieldy spreadsheet, manual data re-entry, or legacy systems slowing
+          your team down - tell us briefly below. We will review it and reply with practical, realistic ideas (no sales
+          pressure).
+        </p>
+
+        <!-- Inline Error Banner if submission fails -->
+        <div id="errorBanner" class="error-banner" role="alert"></div>
+
+        <form id="leadForm" action="https://formsubmit.co/support@findonsoftware.com" method="POST">
+          <!-- FormSubmit Configuration -->
+          <input type="hidden" name="_subject" id="emailSubject" value="New enquiry from November Fair stand" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          <input type="hidden" name="_next" value="https://findonsoftware.com/fair?submitted=true" />
+
+          <!-- Name Field -->
+          <div class="form-group">
+            <label for="name">Your Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" required placeholder="e.g. Alex Morgan" autocomplete="name" />
+          </div>
+
+          <!-- Email Field -->
+          <div class="form-group">
+            <label for="email">Work Email <span class="required">*</span></label>
+            <input type="email" id="email" name="email" required placeholder="e.g. alex@company.co.uk"
+              autocomplete="email" />
+            <span class="field-hint">Where we can email you back.</span>
+          </div>
+
+          <!-- Company Field -->
+          <div class="form-group">
+            <label for="company">Organisation or Sector <span class="optional">(optional)</span></label>
+            <input type="text" id="company" name="company" placeholder="e.g. Acme Logistics / NHS Trust / Independent"
+              autocomplete="organization" />
+          </div>
+
+          <!-- Process / Challenge Description -->
+          <div class="form-group">
+            <label for="awkward_process">What process would you like to make easier? <span
+                class="required">*</span></label>
+            <textarea id="awkward_process" name="awkward_process" rows="4" required
+              placeholder="e.g. Every week we spend hours copy-pasting data between spreadsheets and our database to produce reporting..."></textarea>
+            <span class="field-hint">A couple of sentences is plenty.</span>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" id="submitBtn" class="submit-btn">
+            <span class="spinner" aria-hidden="true"></span>
+            <span class="btn-text">Send note to Us</span>
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+
+          <p class="assurance-text">
+            Sent directly to <strong>support@findonsoftware.com</strong>.<br />
+            We will reply within 1–2 business days. No marketing lists or spam.
+          </p>
+        </form>
+
+        <div class="direct-contact">
+          Prefer to email directly? You can reach us at <a
+            href="mailto:support@findonsoftware.com?subject=Enquiry%20from%20November%20Fair">support@findonsoftware.com</a>
+          or phone <a href="tel:+442086387609">+44 20 8638 7609</a>.
+        </div>
+      </div>
+
+      <!-- Confirmation View (Shown on Successful Submission) -->
+      <div id="confirmationView" class="confirmation-view" role="status" aria-live="polite">
+        <div class="confirmation-icon" aria-hidden="true">&#10003;</div>
+        <h2 id="confirmHeading">Thank you!</h2>
+        <p>
+          Your note has been sent directly to us at <strong>support@findonsoftware.com</strong>.
+        </p>
+        <p>
+          We will review your enquiry and get back to you with thoughtful, practical ideas within 1–2 business days.
+        </p>
+        <p style="font-weight: 500; color: var(--brand-navy); margin-top: 18px;">
+          Enjoy the rest of the fair!
+        </p>
+        <div class="confirmation-actions">
+          <a href="../index.html" class="action-link action-link-primary">Visit Findon Software Homepage</a>
+          <button type="button" id="resetBtn" class="action-link action-link-secondary"
+            style="border:none; cursor:pointer;">Send another note</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      Findon Software Ltd &bull; 263 Findon Road, BN14 0HA &bull; Registered in England and Wales (#10042735)
+    </p>
+    <p style="margin-top: 6px;">
+      <a href="../Home/PrivacyPolicy/index.html">Privacy Policy</a> &bull; <a
+        href="../index.html">findonsoftware.com</a>
+    </p>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("leadForm");
+      var submitBtn = document.getElementById("submitBtn");
+      var formView = document.getElementById("formView");
+      var confirmationView = document.getElementById("confirmationView");
+      var confirmedName = document.getElementById("confirmedName");
+      var errorBanner = document.getElementById("errorBanner");
+      var resetBtn = document.getElementById("resetBtn");
+      var emailSubject = document.getElementById("emailSubject");
+
+      // Check if URL has ?submitted=true (non-JS or standard POST redirect fallback)
+      var urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.get("submitted") === "true") {
+        var queryName = urlParams.get("name");
+        showConfirmation(queryName);
+      }
+
+      function showConfirmation(name) {
+        var headingElem = document.getElementById("confirmHeading");
+        if (name && name.trim()) {
+          var firstName = name.trim().split(" ")[0];
+          headingElem.textContent = "Thank you, " + firstName + "!";
+        } else {
+          headingElem.textContent = "Thank you!";
+        }
+        formView.style.display = "none";
+        confirmationView.style.display = "block";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      form.addEventListener("submit", function (e) {
+        // Use AJAX if fetch is supported
+        if (window.fetch) {
+          e.preventDefault();
+          errorBanner.style.display = "none";
+          errorBanner.innerHTML = "";
+
+          var nameVal = document.getElementById("name").value;
+          var emailVal = document.getElementById("email").value;
+          var companyVal = document.getElementById("company").value;
+          var processVal = document.getElementById("awkward_process").value;
+
+          // Update subject line with submitter name
+          if (nameVal) {
+            emailSubject.value = "New enquiry from November Fair stand: " + nameVal;
+          }
+
+          submitBtn.disabled = true;
+          submitBtn.classList.add("is-submitting");
+          var btnText = submitBtn.querySelector(".btn-text");
+          var originalText = btnText.textContent;
+          btnText.textContent = "Sending note...";
+
+          var payload = {
+            name: nameVal,
+            email: emailVal,
+            company: companyVal || "Not specified",
+            "awkward_process": processVal,
+            _subject: emailSubject.value,
+            _template: "table",
+            _captcha: "false"
+          };
+
+          fetch("https://formsubmit.co/ajax/support@findonsoftware.com", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify(payload)
+          })
+            .then(function (response) {
+              if (response.ok) {
+                return response.json();
+              }
+              throw new Error("Server responded with status " + response.status);
+            })
+            .then(function () {
+              submitBtn.classList.remove("is-submitting");
+              submitBtn.disabled = false;
+              btnText.textContent = originalText;
+              form.reset();
+              showConfirmation(nameVal);
+            })
+            .catch(function (err) {
+              submitBtn.classList.remove("is-submitting");
+              submitBtn.disabled = false;
+              btnText.textContent = originalText;
+
+              var mailtoLink = "mailto:support@findonsoftware.com" +
+                "?subject=" + encodeURIComponent("Enquiry from November Fair - " + nameVal) +
+                "&body=" + encodeURIComponent("Name: " + nameVal + "\nEmail: " + emailVal + "\nOrganisation: " + companyVal + "\n\nAwkward process:\n" + processVal);
+
+              errorBanner.innerHTML = "We couldn't connect right now. Your text is safe! You can either try clicking submit again or <a href=\"" + mailtoLink + "\">click here to send via your email app</a>.";
+              errorBanner.style.display = "block";
+            });
+        }
+        // If fetch not supported, form will submit normally via POST to formsubmit.co
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          confirmationView.style.display = "none";
+          formView.style.display = "block";
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>
