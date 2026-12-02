@@ -10,15 +10,15 @@
   <rect width="1600" height="1000" fill="url(#bg)" />
   <rect x="76" y="72" width="1448" height="856" rx="34" fill="#f0f5f7" />
   <rect x="118" y="118" width="280" height="764" rx="28" fill="#1b3c47" />
-  <text x="166" y="204" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">Rectangle</text>
-  <text x="166" y="260" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">Rooms</text>
-  <text x="166" y="320" fill="#7eb3c4" font-family="Segoe UI, Arial, sans-serif" font-size="24">
-    <tspan x="166" dy="0">Daily logic</tspan>
-    <tspan x="166" dy="30">puzzles</tspan>
+  <text x="152" y="200" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">Rectangle</text>
+  <text x="152" y="248" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">Rooms</text>
+  <text x="152" y="308" fill="#7eb3c4" font-family="Segoe UI, Arial, sans-serif" font-size="24">
+    <tspan x="152" dy="0">Daily logic</tspan>
+    <tspan x="152" dy="30">puzzles</tspan>
   </text>
-  <rect x="166" y="390" width="144" height="64" rx="16" fill="#2a5a68" />
-  <rect x="166" y="480" width="144" height="64" rx="16" fill="#2a5a68" />
-  <rect x="166" y="570" width="144" height="64" rx="16" fill="#2a5a68" />
+  <rect x="152" y="384" width="212" height="64" rx="16" fill="#2a5a68" />
+  <rect x="152" y="472" width="212" height="64" rx="16" fill="#2a5a68" />
+  <rect x="152" y="560" width="212" height="64" rx="16" fill="#2a5a68" />
   <!-- Main content area header -->
   <rect x="430" y="140" width="1054" height="100" rx="24" fill="#ffffff" />
   <text x="476" y="204" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="600">Play daily puzzles and explore a growing collection</text>
@@ -58,12 +58,12 @@
   <circle cx="760" cy="710" r="24" fill="#7eb3c4" />
   <text x="760" y="717" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">→</text>
   <!-- Feature badges -->
-  <rect x="900" y="430" width="140" height="50" rx="12" fill="#f0f5f7" />
-  <text x="970" y="462" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Daily Challenge</text>
-  <rect x="900" y="510" width="140" height="50" rx="12" fill="#f0f5f7" />
-  <text x="970" y="542" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Anonymous Play</text>
-  <rect x="900" y="590" width="140" height="50" rx="12" fill="#f0f5f7" />
-  <text x="970" y="622" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Leaderboards</text>
+  <rect x="885" y="430" width="170" height="50" rx="12" fill="#f0f5f7" />
+  <text x="970" y="461" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Daily Challenge</text>
+  <rect x="885" y="510" width="170" height="50" rx="12" fill="#f0f5f7" />
+  <text x="970" y="541" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Anonymous Play</text>
+  <rect x="885" y="590" width="170" height="50" rx="12" fill="#f0f5f7" />
+  <text x="970" y="621" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Leaderboards</text>
   <!-- Additional UI elements -->
   <rect x="1100" y="430" width="320" height="220" rx="16" fill="#f0f5f7" />
   <text x="1130" y="460" fill="#1b3c47" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Recent Puzzles</text>
