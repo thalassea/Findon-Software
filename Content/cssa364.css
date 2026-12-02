@@ -1321,7 +1321,7 @@ figure.effect-honey:hover h2 i {
 
 .tm-case-studies-track {
   position: relative;
-  min-height: 580px;
+  min-height: 500px;
   transition: height 0.5s ease;
 }
 
@@ -1343,9 +1343,9 @@ figure.effect-honey:hover h2 i {
 
 .tm-case-study-card {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
   height: 100%;
-  min-height: 540px;
+  min-height: 480px;
   background: rgba(255, 255, 255, 0.96);
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 30px;
@@ -1355,62 +1355,82 @@ figure.effect-honey:hover h2 i {
 
 .tm-case-study-media {
   position: relative;
-  background: linear-gradient(135deg, #0d2740, #25567f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(18px, 2.4vw, 32px);
+  background: linear-gradient(135deg, var(--media-bg-start, #0d2740), var(--media-bg-end, #25567f));
 }
 
 .tm-case-study-image {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  max-height: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.24);
 }
 
 .tm-case-study-content {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: clamp(2rem, 3vw, 3.5rem);
+  padding: clamp(1.75rem, 2.8vw, 3rem);
 }
 
 .tm-case-study-category {
-  margin: 0 0 16px;
+  margin: 0 0 14px;
   color: #69879c;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 
 .tm-case-study-title {
-  margin: 0 0 18px;
+  margin: 0 0 16px;
   color: #173a56;
-  font-size: clamp(2rem, 3.4vw, 3rem);
+  font-size: clamp(1.9rem, 3.1vw, 2.75rem);
   line-height: 1.08;
 }
 
 .tm-case-study-blurb {
   margin: 0;
-  max-width: 34ch;
+  max-width: 44ch;
   color: #516575;
-  font-size: 1.05rem;
-  line-height: 1.85;
+  font-size: 1.02rem;
+  line-height: 1.75;
 }
 
 .tm-case-study-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
   margin-top: auto;
-  padding-top: 30px;
+  padding-top: 24px;
 }
 
 .tm-case-study-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.2;
   text-decoration: none;
+  transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
 }
 
 .tm-case-study-link:hover,
 .tm-case-study-link:focus {
   text-decoration: none;
+  transform: translateY(-1px);
 }
 
 .tm-case-study-link:focus-visible {
@@ -1650,16 +1670,18 @@ p {
   }
 
   .tm-case-studies-track {
-    min-height: 780px;
+    min-height: 0;
   }
 
   .tm-case-study-card {
     grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
     min-height: 0;
   }
 
   .tm-case-study-media {
-    min-height: 320px;
+    min-height: 0;
+    padding: 20px;
   }
 
   .tm-case-study-blurb {
@@ -1699,15 +1721,20 @@ p {
   }
 
   .tm-case-studies-track {
-    min-height: 700px;
+    min-height: 0;
   }
 
   .tm-case-study-media {
-    min-height: 240px;
+    min-height: 0;
+    padding: 14px;
+  }
+
+  .tm-case-study-image {
+    border-radius: 12px;
   }
 
   .tm-case-study-content {
-    padding: 28px 24px 30px;
+    padding: 24px 22px 26px;
   }
 
   .tm-case-study-category {
@@ -1721,7 +1748,16 @@ p {
 
   .tm-case-study-blurb {
     font-size: 1rem;
-    line-height: 1.75;
+    line-height: 1.72;
+  }
+
+  .tm-case-study-actions {
+    padding-top: 20px;
+  }
+
+  .tm-case-study-link {
+    font-size: 0.94rem;
+    padding: 10px 16px;
   }
 
   .tm-case-studies-controls {
