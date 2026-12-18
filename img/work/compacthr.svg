@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.3" fill="#aecbce"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="#edf6f6"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <g fill="none" stroke="#287d90" stroke-width="4">
+    <path d="M188 109H245Q275 109 275 139V195Q275 225 305 225H600M188 309H245Q275 309 275 279V255Q275 225 305 225"/>
+    <path d="m566 211 16 14-16 14"/>
+  </g>
+  <g fill="#fff" stroke="#225070" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="135" cy="109" r="54"/>
+    <circle cx="127" cy="99" r="13"/>
+    <path d="M102 134Q106 106 127 116Q148 106 152 134ZM157 90V110M147 100H167"/>
+    <circle cx="135" cy="309" r="54"/>
+    <path d="M106 295H164M106 323H164"/>
+    <g fill="#ffc288"><circle cx="124" cy="295" r="8"/><circle cx="148" cy="323" r="8"/></g>
+    <circle cx="658" cy="225" r="74" fill="#225070"/>
+    <path d="M630 193H686V257L672 249L658 257L644 249L630 257Z"/>
+    <path d="M644 210H672M644 223H672M644 236H657"/>
+  </g>
+  <circle cx="406" cy="225" r="86" fill="#c1ebe0" stroke="#268478" stroke-width="2" stroke-dasharray="4 6"/>
+  <path d="M406 166L452 184V216Q452 256 406 281Q360 256 360 216V184Z" fill="#12796d"/>
+  <path d="m384 219 15 15 30-32" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="24" fill="#153e54">
+    <text x="135" y="200">New starters</text>
+    <text x="135" y="400">HR changes</text>
+    <text x="406" y="350">Validation</text>
+    <text x="658" y="338">Payroll</text>
+  </g>
+</svg>

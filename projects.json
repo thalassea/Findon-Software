@@ -1,0 +1,66 @@
+[
+  {
+    "title": "E-PGME",
+    "category": "Healthcare / NHS collaboration",
+    "description": "We built E-PGME with NHS partners to reduce the paperwork behind postgraduate medical education. Teams can organise teaching events, record attendance by QR code and manage study leave and expenses, with reports drawn from the same records.",
+    "url": "https://epgme.uk",
+    "image": "/img/work/e-pgme.webp",
+    "alt": "E-PGME dashboard showing attendance trends and upcoming teaching events."
+  },
+  {
+    "title": "Kribik",
+    "category": "Service desk / Project management",
+    "description": "We designed and built Kribik so support and development teams can work together without switching between separate tools. It connects help desk tickets, service levels and approvals with project boards, Git changes and releases.",
+    "url": "https://kribik.com",
+    "image": "/img/work/kribik.webp",
+    "alt": "Kribik reports showing ticket volumes, closures and average resolution time."
+  },
+  {
+    "title": "CompactHR",
+    "category": "HR / Payroll",
+    "description": "We developed a cloud portal for CompactHR that checks payroll changes as staff enter them. Small businesses can onboard employees and pass changes from HR to payroll without repeatedly typing the same details.",
+    "url": "https://compacthr.com",
+    "image": "/img/work/compacthr.svg",
+    "alt": "Workflow showing new starters and HR changes passing through validation before payroll."
+  },
+  {
+    "title": "One Mortgage Systems",
+    "category": "Financial services / Modernisation",
+    "description": "As contractors, we helped One Mortgage Systems move core parts of its legacy ASP.NET mortgage application to .NET 8. The work made those components easier to maintain and develop as the platform evolves.",
+    "url": "",
+    "image": "/img/work/one-mortgage-systems.svg",
+    "alt": "Diagram of selected components moving from the legacy ASP.NET platform to .NET 8."
+  },
+  {
+    "title": "SBS Insurance Services",
+    "category": "Data migration / Search",
+    "description": "We supported SBS Insurance Services with data migration and configured Elasticsearch. This helped the team move records reliably and find the information they need in their day-to-day work.",
+    "url": "https://sbs-claims.co.uk/",
+    "image": "/img/work/sbs-insurance-services.svg",
+    "alt": "Diagram showing records organised into a searchable Elasticsearch index."
+  },
+  {
+    "title": "ProductNormaliser",
+    "category": "Open source / Product data",
+    "description": "Retailers and manufacturers often describe the same product differently. We maintain an open-source engine that matches products across sources, standardises attributes and shows the evidence behind each merged record, making catalogue comparisons easier to check.",
+    "url": "https://github.com/hutchpd/ProductNormaliser/",
+    "image": "/img/work/productnormaliser.svg",
+    "alt": "Example of two different weight formats normalised to one value for the same product."
+  },
+  {
+    "title": "AI Medical Scribe",
+    "category": "Applied AI / Research prototype",
+    "description": "We built a browser prototype to explore how clinicians could draft notes from consultations without a dedicated application server. It combines live transcription with on-device summarisation, document drafting and structured FHIR export.",
+    "url": "https://github.com/hutchpd/AI-Medical-Scribe",
+    "image": "/img/work/ai-medical-scribe.webp",
+    "alt": "AI Medical Scribe demo with an empty live transcript beside the manual notes area."
+  },
+  {
+    "title": "RectangleRooms",
+    "category": "Web application / Logic puzzles",
+    "description": "We created and host RectangleRooms so players can try daily logic puzzles in their browser without installing an app or creating an account. Campaigns and leaderboards give regular players longer challenges.",
+    "url": "https://rectanglerooms.findonsoftware.com",
+    "image": "/img/work/rectanglerooms.webp",
+    "alt": "A daily RectangleRooms puzzle in progress, with three coloured rectangles drawn around numbered clues."
+  }
+]

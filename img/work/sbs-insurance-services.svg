@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <g id="record" stroke="#264d70" stroke-width="3" stroke-linejoin="round">
+      <path d="M-26-35H10L26-19V35H-26Z" fill="#fff"/>
+      <path d="M10-35V-19H26M-14-6H14M-14 6H14M-14 18H4" fill="none"/>
+    </g>
+    <path id="layer" d="M-86 0V37C-86 77 86 77 86 37V0" stroke="#204563" stroke-width="3"/>
+  </defs>
+  <rect width="800" height="450" fill="#edf1f8"/>
+  <circle cx="399" cy="206" r="169" fill="#dee7f3"/>
+  <circle cx="399" cy="206" r="142" fill="none" stroke="#91aaca" stroke-width="2" stroke-dasharray="4 7"/>
+  <g fill="none" stroke="#4b7ba1" stroke-width="4">
+    <path d="M134 105C225 105 204 206 303 206M137 206H305M134 307C225 307 204 206 303 206"/>
+    <path d="M476 206H633" stroke-dasharray="6 7"/>
+  </g>
+  <use href="#record" x="108" y="105"/>
+  <use href="#record" x="108" y="206"/>
+  <use href="#record" x="108" y="307"/>
+  <g transform="translate(399 206)">
+    <use href="#layer" y="30" fill="#396787"/>
+    <use href="#layer" y="-15" fill="#288686"/>
+    <use href="#layer" y="-60" fill="#f7b856"/>
+    <ellipse cy="-60" rx="86" ry="30" fill="#ffda91" stroke="#204563" stroke-width="3"/>
+    <path d="M-58-35V-20M-58 10V25M-58 55V70" stroke="#fff" stroke-width="7"/>
+  </g>
+  <path d="M688 242L744 298" stroke="#224965" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="645" cy="199" r="72" fill="#bfebe3" stroke="#224965" stroke-width="11"/>
+  <use href="#record" x="645" y="199"/>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#173e58">
+    <text x="108" y="397">Records</text>
+    <text x="399" y="397">Elasticsearch index</text>
+    <text x="658" y="397">Search</text>
+  </g>
+</svg>

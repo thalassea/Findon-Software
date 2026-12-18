@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <pattern id="grid" width="100" height="50" patternUnits="userSpaceOnUse">
+      <path d="M0 0L100 50M100 0L0 50" stroke="#354467"/>
+    </pattern>
+    <g id="module" stroke="#132345" stroke-width="3" stroke-linejoin="round">
+      <path d="M-70 0V36L0 71L70 36V0" fill="currentColor"/>
+      <path d="M0 35V71L70 36V0" fill="#102444" opacity=".35"/>
+      <path d="M-70 0L0-35L70 0L0 35Z" fill="currentColor"/>
+      <path d="M-70 0L0-35L70 0L0 35Z" fill="white" opacity=".33"/>
+    </g>
+  </defs>
+  <rect width="800" height="450" fill="#182948"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <g fill="none" stroke="#81e4da" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M267 198L388 137Q400 131 412 137L503 182" stroke-dasharray="6 10"/>
+    <path d="M478 187L503 182L492 158"/>
+  </g>
+  <g color="#819cc4">
+    <use href="#module" x="194" y="162"/>
+    <use href="#module" x="118" y="200"/>
+    <use href="#module" x="194" y="238"/>
+  </g>
+  <path d="M200 200L270 165L340 200L270 235Z" fill="none" stroke="#81e4da" stroke-width="2" stroke-dasharray="5 6"/>
+  <g color="#8179e8">
+    <use href="#module" x="606" y="162"/>
+    <use href="#module" x="682" y="200"/>
+    <use href="#module" x="606" y="238"/>
+  </g>
+  <use href="#module" x="530" y="200" color="#56cbbb"/>
+  <use href="#module" x="399" y="116" color="#56cbbb"/>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" fill="#fff" font-size="27">
+    <text x="194" y="362">Legacy ASP.NET</text>
+    <text x="606" y="362">.NET 8</text>
+    <text x="400" y="52" fill="#99f2e8" font-size="21">Selected components</text>
+  </g>
+</svg>

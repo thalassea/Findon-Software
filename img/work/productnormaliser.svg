@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#142e39"/>
+  <g fill="none" stroke-width="4">
+    <path d="M195 140C330 140 312 225 421 225" stroke="#f3bf70"/>
+    <path d="M195 310C330 310 312 225 421 225" stroke="#94bdfb"/>
+    <path d="M435 225H636M518 214L530 225L518 236" stroke="#63d7c7"/>
+    <circle cx="421" cy="225" r="66" stroke="#63d7c7" fill="#142e39"/>
+    <path d="M390 213H452M390 237H452" stroke="#63d7c7" stroke-width="9"/>
+  </g>
+  <path d="M55 98H205L247 140L205 182H55Z" fill="#f3bf70"/>
+  <path d="M55 268H205L247 310L205 352H55Z" fill="#94bdfb"/>
+  <g fill="#142e39"><circle cx="211" cy="140" r="7"/><circle cx="211" cy="310" r="7"/></g>
+  <g stroke="#142e39" stroke-width="4" stroke-linejoin="round">
+    <path d="M561 173L643 130L728 173V271L643 314L561 271Z" fill="#68ddc8"/>
+    <path d="M561 173L643 216L728 173L643 130Z" fill="#b6f4e3"/>
+    <path d="M643 216V314L728 271V173Z" fill="#3ea59c"/>
+    <path d="M603 151L686 194V227" fill="none"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#eaf6fa">
+    <text x="144" y="76">Retailer</text>
+    <text x="144" y="246">Manufacturer</text>
+    <text x="421" y="336">Normalise</text>
+    <text x="645" y="100">One product</text>
+    <g font-weight="bold" font-size="32" fill="#142e39">
+      <text x="128" y="151">1.5 kg</text>
+      <text x="128" y="321">1500 g</text>
+      <text x="645" y="367" fill="#84e6d1">1.5 kg</text>
+    </g>
+  </g>
+</svg>

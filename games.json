@@ -1,0 +1,115 @@
+{
+  "shikaku-room": {
+    "title": "Shikaku Room",
+    "description": "Divide a grid into rectangles using nothing but logic. Every clue has its place, every square matters, and there’s no clock ticking in the background.",
+    "gameplay": "Start with a number near an edge. A six could be a long strip or a two-by-three rectangle. Look at the neighbouring clues to rule out shapes until every square has a home.",
+    "genre": "Logic puzzle / Relaxing puzzle",
+    "platforms": ["PlayStation 5", "Xbox Series X|S", "Windows"],
+    "platformNote": "Xbox Play Anywhere",
+    "release": "2026-09-30",
+    "releaseNote": "PlayStation 5: 30 September 2026. Xbox and Windows: 1 September 2026.",
+    "status": "released",
+    "stores": {
+      "PlayStation": "https://store.playstation.com/en-hu/concept/10020513",
+      "Xbox Store": "https://www.xbox.com/en-NZ/games/store/shikaku-room/9n2kbz35ns7l",
+      "Microsoft Store": "https://www.microsoft.com/store/productId/9n2kbz35ns7l"
+    },
+    "seo": "Solve untimed rectangle puzzles in Shikaku Room for PS5, Xbox Series X|S and Windows. Explore gameplay, accessibility options and store links.",
+    "accent": "#ffcf96",
+    "heroAlt": "A framed pastel puzzle board and loose rectangular tiles on a sunlit table.",
+    "screenshots": [
+      "Puzzle 3 with a highlighted square between numbered pastel rectangles.",
+      "Puzzle 4 with narrow strips and larger blocks surrounding the central clues.",
+      "A small starter grid with three numbered clues and a shaded rectangle in the corner."
+    ],
+    "languages": "35 screen languages on PS5, including English, French, German, Japanese and Spanish.",
+    "accessibility": "Colour alternatives, high contrast, adjustable difficulty and skippable puzzles. No rapid button presses required.",
+    "trailer": "",
+    "features": [
+      "Divide the grid into rectangles, each with one clue that tells you its area.",
+      "Work through a campaign from small tutorial grids to large expert boards.",
+      "Solve at your own pace with optional hints and no time limit."
+    ]
+  },
+  "room-for-homicide": {
+    "title": "Room for Homicide",
+    "description": "A body has been discovered in a mansion. Reconstruct the crime scene, uncover concealed evidence and compare witness statements. Somebody is lying. Can you prove who?",
+    "gameplay": "Draw a rectangular evidence zone around each object on the mansion plan. Cover every square without overlapping zones to reveal sealed evidence. As the investigations grow more demanding, look for the detail that makes an alibi impossible.",
+    "genre": "Murder mystery / Logic puzzle",
+    "platforms": ["PlayStation 5"],
+    "release": "2026-12-25",
+    "status": "auto",
+    "stores": {"PlayStation": "https://store.playstation.com/en-us/concept/10021685"},
+    "seo": "Investigate a mansion murder in Room for Homicide on PS5. Explore evidence zones, witness statements, gameplay screenshots and the official trailer.",
+    "accent": "#f6ae83",
+    "heroAlt": "A detective in a dimly lit mansion beside a staircase and a moonlit window.",
+    "screenshots": [
+      "Partly drawn evidence zones on the mansion plan in The Billiard Room Affair.",
+      "The completed nine-room plan with all 180 squares accounted for.",
+      "The accusation form with suspects and weapons to choose from.",
+      "Inspector Wren’s case summary over the mansion hallway."
+    ],
+    "languages": "",
+    "accessibility": "Adjustable difficulty, skippable puzzles, practice mode and separate volume controls. No button holds required.",
+    "trailer": "MfLcqLFKN2A",
+    "features": [
+      "Investigate 12 cases, starting with a guided introduction from Inspector Ambrose Wren.",
+      "Draw evidence zones on an 18 × 10 plan and check witness statements before naming the killer.",
+      "Enter a seed to play the same generated mystery on another machine."
+    ]
+  },
+  "pompeii-ruins": {
+    "title": "Pompeii Ruins",
+    "description": "Excavate the buried houses of Pompeii, piece together their original floor plans and identify the objects left behind. Watch ancient Roman homes return to life.",
+    "gameplay": "A heap of tiles is a clue to the size of a room. Use the clues together to reconstruct the house, then examine what survived inside it. Progress through the archaeological society as you uncover more elaborate homes.",
+    "genre": "Archaeology / Logic puzzle",
+    "platforms": ["PlayStation 5"],
+    "release": "2027-01-30",
+    "status": "auto",
+    "stores": {"PlayStation": "https://store.playstation.com/en-us/concept/10021835"},
+    "seo": "Explore Pompeii Ruins, an archaeological logic puzzle for PS5. See the journey from buried floor plans to reconstructed Roman villas.",
+    "accent": "#ffce88",
+    "heroAlt": "An archaeologist holding a trowel among the columns and walls of Pompeii.",
+    "screenshots": [
+      "Numbered tile heaps and room outlines at the House of the Quiet Garden.",
+      "Finds marked on the excavated floor plan beside a notebook of unidentified objects.",
+      "A 3D reconstruction of the Villa of the Rose Garden viewed from above.",
+      "An open excavation notebook listing sites alongside the plan of the House of the Cypress."
+    ],
+    "languages": "",
+    "accessibility": "Large text, high-contrast markers, reduced motion and separate volume controls.",
+    "trailer": "5oDGx1zrsrI",
+    "features": [
+      "Excavate 105 sites across 15 seasons, from small houses to villas.",
+      "Trace each floor plan from fallen roof tiles, then identify the finds in each room.",
+      "Explore a 3D reconstruction of every house you complete."
+    ]
+  },
+  "seed-crystal": {
+    "title": "Seed Crystal",
+    "description": "Grow crystals inside transparent stones, working through each layer until every space is filled. Explore a three-dimensional world of logic and build your own mineral collection.",
+    "gameplay": "Each number tells you how much space a crystal needs. Turn the stone to see how a choice on one layer affects the next. Take your time: there’s no timer, and procedurally generated challenges await beyond the collection.",
+    "genre": "3D / Spatial logic puzzle",
+    "platforms": ["PlayStation 5"],
+    "release": "2027-01-30",
+    "status": "auto",
+    "stores": {"PlayStation": "https://store.playstation.com/en-us/concept/10021876"},
+    "seo": "Discover Seed Crystal, a 3D spatial logic game for PS5. Rotate transparent stones, grow crystals and display your collection in a museum.",
+    "accent": "#93e2df",
+    "heroAlt": "A numbered crystal cube on a stone plinth in a softly lit museum gallery.",
+    "screenshots": [
+      "Four crystals fill most of the single-layer Clear Meadow puzzle.",
+      "A two-cell crystal taking shape inside the transparent River Cove grid.",
+      "An angled view of the numbered blocks in Distant Hearth.",
+      "The Morning Frost grid with translucent crystals revealing the layers inside."
+    ],
+    "languages": "English and Japanese.",
+    "accessibility": "Shapes distinguish colours, with large text, reduced motion and separate volume controls.",
+    "trailer": "LHnASStZMGg",
+    "features": [
+      "Grow numbered seeds into solid blocks without letting crystals of the same colour touch.",
+      "Rotate and inspect 36 stones layer by layer, then display them in the museum.",
+      "Complete the first two shelves to unlock endless puzzles in the Deep Vein."
+    ]
+  }
+}
